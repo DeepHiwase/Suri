@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "bun --hot src/index.ts",
-    "start": "bun run src/index.ts",
+    "dev": "bun --hot --env-file=../../.env src/index.ts",
+    "start": "bun run --env-file=../../.env src/index.ts",
     "build": "bun build src/index.ts --outdir dist --target bun",
     "typecheck": "tsc --noEmit",
     "test": "bun test"
