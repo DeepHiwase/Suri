@@ -12,6 +12,6 @@
   "dependencies": {
     "@suri/db": "workspace:*",
     "@suri/shared": "workspace:*",
-    "better-auth": "^1.2.5"
+    "better-auth": "^1.7.31"
   }
 }

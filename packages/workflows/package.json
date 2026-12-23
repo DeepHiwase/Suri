@@ -13,6 +13,6 @@
     "@suri/core": "workspace:*",
     "@suri/db": "workspace:*",
     "@suri/shared": "workspace:*",
-    "inngest": "^3.34.0"
+    "inngest": "^4.28.1"
   }
 }
