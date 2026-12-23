@@ -143,4 +143,19 @@ bun run typecheck
 
 # 5. Start Backend API (port 3001)
 bun run dev:api
+
+# 6. In a second terminal, start the web app (port 3000)
+bun run dev:web
 ```
+
+Open [http://localhost:3000](http://localhost:3000) and create your account. New accounts have the `user` role. To bootstrap the first super admin, update your own account in the Suri PostgreSQL database using an authorized database connection:
+
+```sql
+UPDATE users
+SET role = 'super_admin', updated_at = now()
+WHERE email = 'your-account@example.com'
+RETURNING email, role;
+```
+
+Sign out and back in to open `/admin`. The backend checks the role on every admin API request.
+If the API runs at a different URL, set `NEXT_PUBLIC_API_URL` in `apps/web/.env.local` and set `NEXT_PUBLIC_APP_URL` in the root `.env` to the web app's origin so Better Auth trusts it.
