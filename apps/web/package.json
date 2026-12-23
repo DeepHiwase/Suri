@@ -1,0 +1,14 @@
+{
+  "name": "@suri/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Next.js web app scaffold pending Phase 4' && exit 0",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@suri/shared": "workspace:*"
+  }
+}

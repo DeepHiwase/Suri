@@ -1,0 +1,23 @@
+{
+  "name": "suri",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "bun --filter @suri/api dev",
+    "dev:web": "bun --filter @suri/web dev",
+    "build": "bun --filter '*' build",
+    "test": "bun test",
+    "typecheck": "bun --filter '*' typecheck",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  }
+}
